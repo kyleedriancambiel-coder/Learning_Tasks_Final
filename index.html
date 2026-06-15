@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Top 10 Favorites</title>
+
+    <style>
+        body{
+            margin:0;
+            padding:40px;
+            font-family:"Times New Roman", Times, serif;
+            background-image:url("background.jpg");
+        }
+
+        h1{
+            margin-bottom:30px;
+    font-size:2em;
+    color:white;
+    text-shadow: 3px 3px 8px black;
+        }
+
+        .container{ 
+            display:grid;
+            grid-template-columns:repeat(5,1fr);
+            gap:20px;
+            max-width:1200px;
+        }
+
+        .card{
+            border:1px solid red;
+            background-color:white;
+            display:flex;
+            flex-direction:column;
+            padding-bottom:20px;
+        }
+
+        .card-header{
+            margin:10px;
+        }
+
+        .card-img-placeholder{
+            width:80%;
+            height:120px;
+            margin:auto;
+        }
+
+        .card-img-placeholder img{
+            width:100%;
+            height:100%;
+            object-fit:cover;
+        }
+
+        .card-desc{
+            text-align:center;
+            padding:10px;
+            font-style:italic;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>My Top 10 Favorite Movies</h1>
+
+<div class="container">
+
+    <div class="card">
+        <div class="card-header">Top 1</div>
+        <div class="card-img-placeholder">
+            <img src="haikyuu.png.webp">
+        </div>
+        <div class="card-desc">
+            <strong>Haikyuu Dumpster Battle</strong><br><br>
+            The epic national tournament volleyball match between longtime rivals Karasuno and Nekoma.
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-header">Top 2</div>
+        <div class="card-img-placeholder">
+            <img src="grand.png.webp">
+        </div>
+        <div class="card-desc">
+            <strong>Gran Turismo</strong><br><br>
+            The thrilling true story of a teenage gamer who became a professional race car driver.
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-header">Top 3</div>
+        <div class="card-img-placeholder">
+            <img src="f1.png.webp">
+        </div>
+        <div class="card-desc">
+            <strong>F1 The Movie</strong><br><br>
+            A veteran Formula One driver returns to mentor a rising rookie.
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-header">Top 4</div>
+        <div class="card-img-placeholder">
+            <img src="kungfu.png.webp">
+        </div>
+        <div class="card-desc">
+            <strong>KungFu Yoga</strong><br><br>
+            An adventure to locate a lost ancient treasure.
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-header">Top 5</div>
+        <div class="card-img-placeholder">
+            <img src="formers.png.webp">
+        </div>
+        <div class="card-desc">
+            <strong>Transformers</strong><br><br>
+            Alien robots battle on Earth while humanity fights for survival.
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-header">Top 6</div>
+        <div class="card-img-placeholder">
+            <img src="rush.png.webp">
+        </div>
+        <div class="card-desc">
+            <strong>Rush Hour 2</strong><br><br>
+            Two detectives investigate a dangerous criminal case.
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-header">Top 7</div>
+        <div class="card-img-placeholder">
+            <img src="jumanji.png.webp">
+        </div>
+        <div class="card-desc">
+            <strong>Jumanji</strong><br><br>
+            A magical game brings jungle dangers into the real world.
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-header">Top 8</div>
+        <div class="card-img-placeholder">
+            <img src="avaengers.png.webp">
+        </div>
+        <div class="card-desc">
+            <strong>Avengers End Game</strong><br><br>
+            Earth's heroes unite for one final battle.
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-header">Top 9</div>
+        <div class="card-img-placeholder">
+            <img src="wol.webp">
+        </div>
+        <div class="card-desc">
+            <strong>Deadpool & Wolverine</strong><br><br>
+            A chaotic team-up across the multiverse.
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-header">Top 10</div>
+        <div class="card-img-placeholder">
+            <img src="spider.webp">
+        </div>
+        <div class="card-desc">
+            <strong>Spider-Man No Way Home</strong><br><br>
+            Peter Parker faces villains from alternate realities.
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
